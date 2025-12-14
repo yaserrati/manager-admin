@@ -1,0 +1,43 @@
+:root {
+  /* Core Base Colors */
+  --blue: #5e72e4;
+  --indigo: #6610f2;
+  --purple: #6f42c1;
+  --pink: #e83e8c;
+  --red: #EE3232;
+  --orange: #fd7e14;
+  --yellow: #FFFA6F;
+  --green: #297F00;
+  --teal: #20c997;
+  --cyan: #3065D0;
+  --white: #fff;
+  --gray: #6c757d;
+  --gray-dark: #343a40;
+  
+  /* Thematic Colors */
+  --primary: #DC6F43;
+  --secondary: #B7502C;
+  --success: #297F00;
+  --info: #3065D0;
+  --warning: #f59e0b;
+  --danger: #EE3232;
+  --light-bg: #f3f4f6;
+  --dark: #1f2937;
+  --gray-light: #adb5bd;
+  
+  /* Common Variables */
+  --border-radius: 10px;
+  --transition-speed: 0.3s;
+  
+  /* Breakpoints */
+  --breakpoint-xs: 0;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-xxl: 1440px;
+  
+  /* Font Families */
+  --font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Montserrat, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}

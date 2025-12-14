@@ -1,0 +1,22 @@
+
+
+
+::ng-deep .deznav .small-text {
+  font-size: 10px !important;
+  font-weight: 600;   
+  color: #fff;        
+  letter-spacing: 0.3px;
+  display: block;           /* makes centering possible */
+  text-align: left;   
+}
+
+
+::ng-deep .content-body, 
+::ng-deep .fixed-content-body {
+  margin-left: 0 !important;   /* remove offset from sidebar */
+  width: 100% !important;      /* take full width */
+  transition: all 0.3s ease;
+}
+
+
+

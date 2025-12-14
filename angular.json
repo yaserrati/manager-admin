@@ -24,13 +24,21 @@
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
-            ],
+              "src/favicon.ico",
+              "src/assets"
+            ] ,
             "styles": [
+              "node_modules/primeicons/primeicons.css",
+              "./node_modules/primeflex/primeflex.css",
+              "src/assets/css/theme.css",
               "src/styles.scss"
+            ],
+            "scripts": [
+              "src/assets/vendor/global/global.min.js",
+              "src/assets/js/theme.js",
+              "src/assets/js/deznav-init.js",
+              "src/assets/vendor/svganimation/vivus.min.js",
+              "src/assets/vendor/svganimation/svg.animation.js"
             ]
           },
           "configurations": {
@@ -94,5 +102,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
